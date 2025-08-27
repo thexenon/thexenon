@@ -101,8 +101,20 @@ Welcome to my GitHub profile! I'm a passionate developer and researcher blending
 
 ## 📫 Contact & Links
 
-- [LinkedIn](https://www.linkedin.com/in/derek-donkor-32047720a/)
-- Email: donkorderek@gmail.com
+<p>
+  <a href="https://www.linkedin.com/in/derek-donkor-32047720a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:donkorderek@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://t.me/donkorderek" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://wa.me/+233505389520" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
 
 ---
 
